@@ -16,7 +16,6 @@ I'm based in India and enjoy turning ideas into useful software across web devel
 | Project | Description | Tech |
 | --- | --- | --- |
 | [Singularity Project](https://github.com/sioralesttgo/Singularity-Project) | Health and emergency web application | JavaScript |
-| [Portfolio](https://github.com/sioralesttgo/portfolio) | Personal project showcase | Web |
 | [Countdown Application](https://github.com/sioralesttgo/literate-tribble-Countdown-Application-) | A Java countdown application | Java |
 | [Literate Trolley](https://github.com/sioralesttgo/literate-trolley) | A C++ project exploring core programming concepts | C++ |
 

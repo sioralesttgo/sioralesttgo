@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/371308885?v=4" width="120" height="120" alt="Pranav Patil's GitHub profile picture" style="border-radius:50%">
-
 <img src="./assets/profile-art.svg" width="100%" alt="Custom neon artwork with abstract orbital shapes and the words AI, code, and ideas">
 
 # Hi, I'm Pranav Patil

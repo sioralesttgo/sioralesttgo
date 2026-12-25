@@ -6,6 +6,8 @@
 
 **AI enthusiast building practical tools that make everyday life easier.**
 
+[**Visit my portfolio**](https://pranavpatil-portfolio.vercel.app/)
+
 [![GitHub followers](https://img.shields.io/github/followers/sioralesttgo?style=for-the-badge&logo=github&color=7C3AED)](https://github.com/sioralesttgo)
 [![Profile views](https://komarev.com/ghpvc/?username=sioralesttgo&label=PROFILE+VIEWS&style=for-the-badge&color=7C3AED)](https://github.com/sioralesttgo)
 
